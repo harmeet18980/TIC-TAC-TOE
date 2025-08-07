@@ -42,3 +42,10 @@ const checkWinner = () =>{
           }
     }
 }
+reset.addEventListener("click",()=>{
+    box.forEach((b)=>{
+        b.innerText="";
+        b.disabled=false;
+    });
+    turnO=true;
+})
